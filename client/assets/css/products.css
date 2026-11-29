@@ -1,0 +1,342 @@
+/* ================= HEADER ================= */
+
+.products-header {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    padding: 90px 0 80px;
+    background: #111;
+    color: #fff;
+    text-align: center;
+}
+
+/* Saffron rings in two corners, same as the newsletter */
+.products-header::before,
+.products-header::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    width: 340px;
+    height: 340px;
+    border-radius: 50%;
+    background: repeating-radial-gradient(
+        circle,
+        transparent 0 22px,
+        rgba(252, 163, 17, 0.22) 22px 24px
+    );
+    pointer-events: none;
+}
+
+.products-header::before {
+    top: -140px;
+    left: -140px;
+}
+
+.products-header::after {
+    right: -140px;
+    bottom: -140px;
+}
+
+.products-header h1 {
+    margin: 0 0 1rem;
+    color: #fff;
+    font-size: clamp(3rem, 11vw, 7.5rem);
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -0.04em;
+}
+
+.products-header p {
+    max-width: 42ch;
+    margin: 0 auto;
+    color: #d7deee;
+    font-size: 1.1rem;
+}
+
+
+/* ================= SIDEBAR ================= */
+
+.filter-box {
+    padding: 0;
+    border: 0;
+    background: transparent;
+}
+
+.filter-box h5 {
+    color: #111;
+}
+
+.category-link {
+    display: block;
+    margin-bottom: 4px;
+    padding: 10px 14px;
+    border-radius: 12px;
+    color: #555;
+    font-size: 15px;
+    text-decoration: none;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.category-link:hover {
+    background: #efefef;
+    color: #111;
+}
+
+.category-link.active {
+    background: #efefef;
+    color: #111;
+    font-weight: 600;
+}
+
+
+/* ================= SEARCH ================= */
+
+.search-form .input-group {
+    flex-wrap: nowrap;
+    align-items: center;
+    padding: 6px;
+    border: 1px solid #ddd;
+    border-radius: 999px;
+    background: #fff;
+    transition: box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.search-form .input-group:focus-within {
+    border-color: #fca311;
+    box-shadow: 0 0 0 3px rgba(252, 163, 17, 0.45);
+}
+
+.search-form .form-control {
+    margin-left: 0;
+    padding: 0.7rem 1.2rem;
+    border: 0;
+    border-radius: 999px !important;
+    background: transparent;
+    box-shadow: none;
+    color: #111;
+    font-size: 0.95rem;
+}
+
+.search-form .form-control:focus {
+    background: transparent;
+    box-shadow: none;
+}
+
+.search-form .form-control::placeholder {
+    color: #7b869c;
+}
+
+.search-form .btn {
+    margin-left: 0 !important;
+    padding: 0.7rem 1.6rem;
+    border: 1px solid #111;
+    border-radius: 999px !important;
+    background: #111;
+    color: #fff;
+    font-weight: 600;
+    transition: background 0.2s ease;
+}
+
+.search-form .btn:hover,
+.search-form .btn:active,
+.search-form .btn:focus-visible {
+    border-color: #333;
+    background: #333;
+    color: #fff;
+}
+
+
+/* ================= PRODUCT CARDS ================= */
+
+.product-card {
+    height: 100%;
+    background: transparent;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-image {
+    height: 260px;
+    background: #efefef;
+    border-radius: 20px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+}
+
+.product-image img {
+    max-width: 100%;
+    max-height: 200px;
+    object-fit: contain;
+}
+
+/* Category pill (top right) */
+.product-category {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    background: #fff;
+    border: 1px solid #e2e2e2;
+    color: #111;
+    padding: 5px 16px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.product-info {
+    padding: 18px 2px 0;
+}
+
+.product-info h5 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin: 0 0 8px;
+    color: #111;
+}
+
+.product-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.rating {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #777;
+    font-size: 14px;
+}
+
+.rating i {
+    color: #f5a623;
+}
+
+.product-price {
+    color: #111;
+    font-size: 1.4rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.product-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.product-btn-cart,
+.product-btn-buy {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 46px;
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.product-btn-cart {
+    background: #fff;
+    color: #111;
+    border: 1px solid #ddd;
+}
+
+.product-btn-cart:hover {
+    background: #f3f3f3;
+    color: #111;
+}
+
+.product-btn-buy {
+    background: #111;
+    color: #fff;
+    border: 1px solid #111;
+}
+
+.product-btn-buy:hover {
+    background: #333;
+    color: #fff;
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 991px) {
+
+    /* Categories become wrapping pills above the grid */
+    .filter-box {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .filter-box h5 {
+        width: 100%;
+        margin-bottom: 4px !important;
+    }
+
+    .category-link {
+        margin-bottom: 0;
+        padding: 8px 16px;
+        border: 1px solid #e2e2e2;
+        border-radius: 999px;
+        font-size: 14px;
+    }
+
+    .category-link.active {
+        border-color: #111;
+        background: #111;
+        color: #fff;
+    }
+
+}
+
+@media (max-width: 575px) {
+
+    .products-header {
+        padding: 60px 0 50px;
+    }
+
+    .product-image {
+        height: 200px;
+        padding: 16px;
+    }
+
+    .product-image img {
+        max-height: 150px;
+    }
+
+    .product-info h5 {
+        font-size: 1rem;
+    }
+
+    .product-price {
+        font-size: 1.15rem;
+    }
+
+    .product-actions {
+        flex-direction: column;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .product-card,
+    .search-form .input-group,
+    .category-link {
+        transition: none;
+    }
+
+}

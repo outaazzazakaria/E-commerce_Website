@@ -1,0 +1,38 @@
+/*
+|--------------------------------------------------------------------------
+| Register page
+| Reuses everything from login.css, this file only adds the extras.
+|--------------------------------------------------------------------------
+*/
+
+.register-hint {
+    display: block;
+    margin-top: 6px;
+    padding-left: 6px;
+    color: #777;
+    font-size: 13px;
+}
+
+/* Honeypot */
+.register-hp {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
+/* The form is taller than the login one, so tighten the spacing a bit */
+.login-form-wrap {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+}
+
+@media (max-width: 767px) {
+
+    .login-form-wrap {
+        padding-top: 2rem;
+        padding-bottom: 2.25rem;
+    }
+
+}

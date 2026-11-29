@@ -1,0 +1,163 @@
+/* ===== Base ===== */
+body {
+  background: #f5f6fa;
+  color: #222;
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
+}
+
+/* ===== Admin navbar ===== */
+.admin-navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 32px;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.admin-navbar h4 {
+  margin: 0;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.admin-navbar a {
+  color: #222;
+  text-decoration: none;
+  padding: 6px 14px;
+  font-weight: 600;
+  border-bottom: 2px solid transparent;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.admin-navbar a:hover {
+  border-bottom-color: #000;
+  transform: scale(1.08);
+}
+
+/* ===== Page title ===== */
+.container h2 {
+  position: relative;
+  padding-bottom: 8px;
+}
+
+.container h2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 50px;
+  height: 3px;
+  background: #000;
+  border-radius: 2px;
+}
+
+/* ===== Table card ===== */
+.table-responsive {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.07);
+  padding: 8px;
+}
+
+.table {
+  margin-bottom: 0;
+  border-color: #eceef3;
+}
+
+.table thead th {
+  background: #111;
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-color: #111;
+  white-space: nowrap;
+  padding: 12px;
+}
+
+.table tbody td {
+  padding: 12px;
+  font-size: 0.9rem;
+  vertical-align: middle;
+}
+
+.table-hover tbody tr {
+  transition: background 0.2s;
+}
+
+.table-hover tbody tr:hover {
+  background: #f1f3f9;
+}
+
+/* ===== Status badges ===== */
+.badge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+/* ===== Action form ===== */
+.table form select {
+  min-width: 120px;
+  border: 2px solid #ccc;
+  border-radius: 0;
+  font-size: 0.8rem;
+  transition: 0.2s;
+}
+
+.table form select:focus {
+  outline: none;
+  border-color: #000;
+  box-shadow: -3px -3px 0 #000;
+}
+
+.table form .btn {
+  border-radius: 20px;
+  padding: 4px 16px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  background: #111;
+  border-color: #111;
+  transition: transform 0.2s;
+}
+
+.table form .btn:hover {
+  background: #000;
+  transform: scale(1.08);
+}
+
+/* ===== Dashboard button ===== */
+.btn-outline-dark {
+  border-radius: 20px;
+  padding: 6px 20px;
+  font-weight: 600;
+  transition: transform 0.2s;
+}
+
+.btn-outline-dark:hover {
+  transform: scale(1.06);
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 767px) {
+  .admin-navbar {
+    padding: 12px 16px;
+  }
+
+  .table thead th,
+  .table tbody td {
+    padding: 10px 8px;
+    font-size: 0.8rem;
+  }
+
+  .table form {
+    flex-direction: column;
+  }
+}
