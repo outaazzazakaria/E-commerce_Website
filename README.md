@@ -1,80 +1,97 @@
-# E-Commerce Website
+# 🛒 E-Commerce Website
 
-### A Modern Online Shopping Platform Built with PHP & MySQL
+### Full-Stack Online Shopping Platform
 
 <p align="center">
-  A dynamic e-commerce web application designed to provide a complete online shopping experience, featuring product management, user authentication, shopping carts, and order processing.
+  A dynamic and responsive e-commerce web application built with PHP, MySQL, and modern web technologies.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/PHP-8+-777BB4?style=for-the-badge&logo=php&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-Markup-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-Styling-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-In%20Development-orange?style=flat-square" />
+  <img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" />
 </p>
 
 ---
 
-## Overview
+## 📌 Overview
 
-**E-Commerce Website** is a full-stack web application developed using native PHP and MySQL. It provides an online shopping environment where customers can browse products, manage their shopping carts, and place orders.
+**E-Commerce Website** is a full-stack online shopping platform developed to provide a structured and convenient shopping experience.
 
-The project also includes an administration system for managing products, categories, customers, and orders.
+The application allows customers to explore products, manage their shopping carts, and place orders, while administrators can manage the store's products, categories, customers, and orders.
 
-It was developed to demonstrate practical skills in backend development, database management, server-side programming, and dynamic web application development.
+The project focuses on practical backend development, relational database design, authentication, and dynamic web application architecture using native PHP.
 
-## Features
+## ✨ Key Features
 
-### User Management
+<table>
+<tr>
+<td width="50%">
 
-- User registration and login.
-- Secure password hashing.
-- Customer profile management.
-- Role-based access (Admin and Client).
+### 👤 User Management
 
-### Product Management
+- User registration and authentication
+- Secure password hashing
+- Customer profile management
+- Admin and Client roles
 
-- Browse available products.
-- Organize products by categories.
-- View product details and prices.
-- Manage product stock and availability.
-- Product images.
+</td>
+<td width="50%">
 
-### Shopping Cart
+### 🛍️ Product Management
 
-- Add products to the shopping cart.
-- Update product quantities.
-- Remove products from the cart.
-- Calculate the cart total.
+- Product catalog
+- Product categories
+- Product details
+- Stock management
+- Product images
 
-### Order Management
+</td>
+</tr>
+<tr>
+<td width="50%">
 
-- Place customer orders.
-- Store delivery information.
-- Support Cash on Delivery and Card payment methods.
-- Track order status:
-  - Pending
-  - Processing
-  - Shipped
-  - Delivered
-  - Cancelled
+### 🛒 Shopping Cart
 
-### Administration
+- Add products to cart
+- Update quantities
+- Remove products
+- Automatic total calculation
 
-- Manage products.
-- Manage categories.
-- Manage users.
-- Manage customer orders.
-- Monitor stock availability.
+</td>
+<td width="50%">
 
-## Technologies Used
+### 📦 Order Management
 
-| Technology   | Purpose                       |
-| ------------ | ----------------------------- |
-| PHP          | Backend development           |
-| MySQL        | Database management           |
-| PDO          | Secure database connectivity  |
-| HTML5        | Web page structure            |
-| CSS3         | Styling and layout            |
-| JavaScript   | Client-side interactions      |
-| Bootstrap    | Responsive interface          |
-| XAMPP        | Local development environment |
-| Git & GitHub | Version control               |
+- Order placement
+- Delivery information
+- Payment method selection
+- Order status tracking
 
-## Project Structure
+</td>
+</tr>
+</table>
+
+## 🧰 Tech Stack
+
+| Category        | Technologies            |
+| :-------------- | :---------------------- |
+| Backend         | PHP                     |
+| Database        | MySQL                   |
+| Database Access | PDO                     |
+| Frontend        | HTML5, CSS3, JavaScript |
+| UI Framework    | Bootstrap               |
+| Local Server    | XAMPP                   |
+| Version Control | Git, GitHub             |
+
+## 🗂️ Project Architecture
 
 ```text
 E-commerce_Website/
@@ -102,54 +119,79 @@ E-commerce_Website/
 └── .gitignore
 ```
 
-_Note: This is an illustrative structure. Actual folders and files may vary depending on the project implementation._
+## 🗄️ Database Structure
 
-## Installation & Setup
+The application uses a relational MySQL database named `ecommerce_db`.
 
-Follow these steps to run the project locally.
+| Table         | Responsibility                |
+| :------------ | :---------------------------- |
+| `users`       | User accounts and roles       |
+| `categories`  | Product categories            |
+| `products`    | Product information and stock |
+| `cart`        | Shopping cart records         |
+| `cart_items`  | Cart product details          |
+| `orders`      | Customer orders               |
+| `order_items` | Products included in orders   |
 
-### 1. Clone the Repository
+**Database Features:**
+
+- Primary and foreign key constraints
+- Relational data integrity
+- Unique constraints
+- Automatic timestamps
+- InnoDB storage engine
+
+## ⚙️ Getting Started
+
+### Prerequisites
+
+Make sure you have installed:
+
+- [XAMPP](https://www.apachefriends.org/)
+- PHP
+- MySQL / MariaDB
+- A modern web browser
+- Git
+
+### Installation
+
+**1. Clone the repository**
 
 ```bash
-git clone https://github.com/USERNAME/E-commerce_Website.git
+git clone https://github.com/outaazzazakaria/E-commerce_Website.git
 ```
 
-### 2. Move the Project
+**2. Move the project**
 
-Move the project folder into the XAMPP `htdocs` directory:
+Place the cloned folder inside:
 
 ```text
-C:/xampp/htdocs/E-commerce_Website
+C:\xampp\htdocs\
 ```
 
-### 3. Start XAMPP
+**3. Start the local server**
 
-Start the following services:
+Open XAMPP Control Panel and start:
 
 - Apache
 - MySQL
 
-### 4. Create the Database
+**4. Import the database**
 
-1. Open phpMyAdmin.
+1. Open `http://localhost/phpmyadmin`.
 2. Create a database named `ecommerce_db`.
-3. Import the SQL file:
+3. Select the database.
+4. Import `database/ecommerce.sql`.
+
+**5. Configure the application**
+
+Create your local configuration file:
 
 ```text
-database/ecommerce.sql
+config/config.php
 ```
 
-### 5. Configure the Database Connection
-
-Open:
-
-```text
-config/config.example.php
-```
-
-Configure the database credentials according to your local environment.
-
-Create your local `config/config.php` using these settings:
+Use the following configuration as a starting point:
 
 ```php
 <?php
@@ -160,98 +202,83 @@ $username = "root";
 $password = "";
 ```
 
-Do not upload your private configuration file to GitHub.
+Adjust the credentials according to your local MySQL configuration.
 
-### 6. Run the Application
+**6. Launch the application**
 
-Open your browser and visit:
+Open your browser:
 
 ```text
 http://localhost/E-commerce_Website/
 ```
 
-## Database Design
+## 🔐 Security Considerations
 
-The application uses a relational MySQL database.
+The project uses or is designed to use the following security practices:
 
-Main database tables:
+- Password hashing with `password_hash()`.
+- Password verification with `password_verify()`.
+- PDO prepared statements.
+- Separation of database credentials.
+- Role-based access restrictions.
+- Server-side input validation.
 
-| Table       | Description                         |
-| ----------- | ----------------------------------- |
-| users       | Customer and administrator accounts |
-| categories  | Product categories                  |
-| products    | Store products                      |
-| cart        | Customer shopping carts             |
-| cart_items  | Products inside shopping carts      |
-| orders      | Customer orders                     |
-| order_items | Products associated with orders     |
+## 🖼️ Application Preview
 
-Database relationships are implemented using primary keys, foreign keys, and referential integrity constraints.
+Screenshots of the application will be added here.
 
-## Security
+|        Homepage         |        Products         |
+| :---------------------: | :---------------------: |
+| Add homepage screenshot | Add products screenshot |
 
-Security considerations implemented or intended for the application include:
+|    Shopping Cart    |     Admin Dashboard      |
+| :-----------------: | :----------------------: |
+| Add cart screenshot | Add dashboard screenshot |
 
-- Password hashing using PHP `password_hash()`.
-- Password verification using `password_verify()`.
-- PDO prepared statements for database operations.
-- Separation of database configuration from public source code.
-- Role-based access control.
+## 🚀 Roadmap
 
-## Screenshots
+- [x] Relational database design
+- [x] Product and category database
+- [x] Shopping cart database
+- [x] Order management database
+- [ ] Complete security implementation
+- [ ] Improve application performance
+- [ ] Advanced search and filtering
+- [ ] Online payment integration
 
-Add screenshots of your application here to demonstrate its interface and main functionalities.
+_Roadmap items should reflect the actual development progress._
 
-Suggested screenshots:
+## 🎯 Project Objectives
 
-- Homepage
-- Products page
-- Product details
-- Shopping cart
-- Login and registration
-- Admin dashboard
-- Order management
+This project was developed to strengthen practical skills in:
 
-Example:
+- Full-stack web development
+- PHP backend programming
+- MySQL database architecture
+- CRUD operations
+- Authentication and authorization
+- Session management
+- E-commerce workflows
+- Version control with Git
 
-```markdown
-![Homepage](assets/screenshots/homepage.png)
-```
+## 👨‍💻 Author
 
-## Future Improvements
+<p align="center">
+  <strong>Zakaria Outaazza</strong><br/>
+  Full-Stack Web Development Student
+</p>
 
-Potential improvements for future versions:
-
-- Online payment gateway integration.
-- Advanced product search and filtering.
-- Product reviews and ratings.
-- Email notifications.
-- Enhanced order tracking.
-- Improved security and validation.
-
-## Learning Objectives
-
-This project demonstrates practical experience in:
-
-- PHP backend development.
-- MySQL database design and relationships.
-- CRUD operations.
-- Authentication and authorization.
-- Session management.
-- E-commerce business logic.
-- Git and GitHub version control.
-
-## Author
-
-**Zakaria Outaazza**
-
-Full Stack Web Development Student
-
-- GitHub: https://github.com/outaazzazakaria
-- LinkedIn: https://linkedin.com/in/zakaria-outaazza/
+<p align="center">
+  <a href="https://github.com/outaazzazakaria">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://linkedin.com/in/zakaria-outaazza/">
+    <img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 
 ---
 
 <p align="center">
-  Developed with passion for Web Development.
+  <sub>Designed and developed with dedication by Zakaria Outaazza.</sub>
 </p>
